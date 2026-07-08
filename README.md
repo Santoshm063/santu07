@@ -100,7 +100,7 @@ pip install -r requirements.txt
 
 ## 👨‍💻 Author
 
-**Harish Dinde**
+**santosh mamadapure**
 
 🎓 BCA Student
 
